@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Magheilashaa | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<script>
+document.addEventListener("mousemove", function(e) {
+
+  const sparkle = document.createElement("div");
+  sparkle.className = "sparkle";
+
+  sparkle.style.left = e.clientX + "px";
+  sparkle.style.top = e.clientY + "px";
+
+  document.body.appendChild(sparkle);
+
+  setTimeout(() => {
+    sparkle.remove();
+  }, 900);
+});
+</script>
+<script>
+function toggleTech(id) {
+  const tech = document.getElementById(id);
+  tech.classList.toggle("active");
+}
+</script>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar">
+  <div class="nav-container">
+
+    <!-- Stylish Name -->
+    <div class="logo">
+      <a href="#home">Magheilashaa</a>
+    </div>
+
+    <!-- Navigation Links -->
+    <nav class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Technical Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#leadership">Leadership</a>
+      <a href="#education">Education</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#skills-extra">Core Strengths</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+  </div>
+</header>
+
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-container">
+
+    <div class="hero-image">
+      <img src="assets/avatar.png" class="hero-avatar">
+    </div>
+
+    <div class="hero-text">
+      <p class="intro-text">
+       <span class="wave">👋</span> Hello! I am 
+       <span class="highlight-name">Magheilashaa</span>
+      </p>
+
+      <h1>
+        AI & Data Analytics <br>
+        <span class="accent">Enthusiast</span>
+      </h1>
+
+      <p class="tagline">
+        Passionate about transforming data into meaningful insights
+        and building intelligent solutions.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+
+  <h2 class="section-title">About Me</h2>
+
+  <div class="about-container">
+
+    <div class="about-text">
+      <p>
+        I am an <span class="highlight">Artificial Intelligence and Data Science</span>
+        undergraduate at <span class="highlight">Kumaraguru College of Technology</span> (CGPA: 8.8).
+        My academic foundation includes machine learning, statistics and data analytics.
+      </p>
+
+      <p>
+        I transform raw datasets into structured insights through predictive modeling,
+        exploratory data analysis and visualization techniques.
+      </p>
+
+      <p>
+        Through hands-on projects and continuous learning,
+        I aim to contribute meaningfully in data-driven roles.
+      </p>
+    </div>
+
+    <div class="about-cards">
+
+      <div class="card">
+        <h3>Data-Driven Thinking</h3>
+        <p>Structured analytical approach to solving complex data problems.</p>
+      </div>
+
+      <div class="card">
+        <h3>Predictive Modeling</h3>
+        <p>Experience building and evaluating ML models.</p>
+      </div>
+
+      <div class="card">
+        <h3>Insight Communication</h3>
+        <p>Translating technical findings into actionable insights.</p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="skills" id="skills">
+
+  <h2 class="section-title">Technical Skills</h2>
+
+  <div class="skill">
+    <div class="skill-title"><span>Python</span><span>90%</span></div>
+    <div class="bar"><div style="width:90%"></div></div>
+  </div>
+
+  <div class="skill">
+    <div class="skill-title"><span>Machine Learning</span><span>85%</span></div>
+    <div class="bar"><div style="width:85%"></div></div>
+  </div>
+
+  <div class="skill">
+    <div class="skill-title"><span>SQL</span><span>80%</span></div>
+    <div class="bar"><div style="width:80%"></div></div>
+  </div>
+
+  <div class="skill">
+    <div class="skill-title"><span>Statistics</span><span>85%</span></div>
+    <div class="bar"><div style="width:85%"></div></div>
+  </div>
+
+  <div class="skill">
+    <div class="skill-title"><span>Power BI</span><span>75%</span></div>
+    <div class="bar"><div style="width:75%"></div></div>
+  </div>
+
+  <div class="skill">
+    <div class="skill-title"><span>Tableau</span><span>70%</span></div>
+    <div class="bar"><div style="width:70%"></div></div>
+  </div>
+
+  <div class="skill">
+    <div class="skill-title"><span>EDA</span><span>85%</span></div>
+    <div class="bar"><div style="width:85%"></div></div>
+  </div>
+
+</section>
+
+<!-- PROJECTS -->
+<section class="projects" id="projects">
+
+  <h2 class="section-title">Projects</h2>
+
+  <!-- HEART -->
+  <div class="project-container">
+
+    <div class="project-text">
+      <h3 class="project-title">Heart Disease Prediction Model</h3>
+
+      <div class="project-box">
+
+        <p class="project-desc">
+          Developed a machine learning model to predict heart disease risk.
+        </p>
+
+        <ul class="project-points">
+          <li>Data preprocessing & feature engineering</li>
+          <li>Model evaluation using accuracy & recall</li>
+          <li>Confusion matrix visualization</li>
+        </ul>
+
+        <button class="tech-btn" onclick="toggleTech('tech1')">View Tech Stack</button>
+
+        <div class="tech-stack" id="tech1">
+          <span>Python</span>
+          <span>Pandas</span>
+          <span>NumPy</span>
+          <span>Scikit-learn</span>
+          <span>Matplotlib</span>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="project-image">
+      <img src="assets/heart-ai.png">
+    </div>
+
+  </div>
+
+  <!-- SALES -->
+  <div class="project-container">
+
+    <div class="project-text">
+      <h3 class="project-title">Garment Sales Forecasting Model</h3>
+
+      <div class="project-box">
+
+        <p class="project-desc">
+          Built SARIMA-based forecasting model for garment sales prediction.
+        </p>
+
+        <ul class="project-points">
+          <li>Trend & seasonality analysis</li>
+          <li>Time-series forecasting</li>
+          <li>Visualization of predictions</li>
+        </ul>
+
+        <button class="tech-btn" onclick="toggleTech('tech2')">View Tech Stack</button>
+
+        <div class="tech-stack" id="tech2">
+          <span>Python</span>
+          <span>Pandas</span>
+          <span>SARIMA</span>
+          <span>Matplotlib</span>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="project-image">
+      <img src="assets/sales-forecast.png">
+    </div>
+
+  </div>
+
+</section>
+<!-- EDUCATION -->
+<section class="education" id="education">
+
+  <h2 class="section-title">Education</h2>
+
+  <div class="education-wrapper">
+
+    <!-- COLLEGE -->
+    <div class="edu-card">
+      <div class="edu-icon">🎓</div>
+
+      <div class="edu-content">
+        <h3>Kumaraguru College of Technology</h3>
+        <h4>B.Tech – Artificial Intelligence & Data Science</h4>
+        <p class="edu-year">2023 – 2027</p>
+
+        <p class="edu-cgpa">CGPA: <span>8.8 / 10</span></p>
+
+        <p class="edu-desc">
+          Comprehensive curriculum covering machine learning, deep learning,
+          data science, statistics and computer science fundamentals
+          with hands-on project experience.
+        </p>
+      </div>
+    </div>
+
+    <!-- SCHOOL -->
+    <div class="edu-card">
+
+      <div class="edu-icon">🏫</div>
+
+      <div class="edu-content">
+        <h3>Sri Nachammal Vidyavani CBSE</h3>
+
+        <p class="edu-desc">
+          Elected as <span class="highlight">Vice Head Girl</span>, representing students
+          and coordinating with faculty and administration.
+        </p>
+
+        <div class="edu-marks">
+          <p>Grade 10: <span>484 / 500 (96.8%)</span></p>
+          <p>Grade 12: <span>443 / 500 (88.6%)</span></p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+<!-- ================= CERTIFICATIONS ================= -->
+<section id="certifications" class="cert-section">
+  <h2 class="section-title">Certifications</h2>
+
+  <div class="cert-grid">
+
+    <!-- LinkedIn Learning -->
+    <div class="cert-card">
+      <h3>Machine Learning with Python – LinkedIn Learning</h3>
+      <p>Machine Learning foundations and Python implementation.</p>
+      <a href="https://lnkd.in/gfHTmcd3" target="_blank" class="cert-btn">
+        View Certificate
+      </a>
+    </div>
+
+    <!-- IBM – Generative AI Introduction & Applications -->
+    <div class="cert-card">
+      <h3>Generative AI: Introduction and Applications – IBM</h3>
+      <p>Introduction to generative AI systems and practical applications.</p>
+      <a href="https://www.coursera.org/account/accomplishments/verify/DX4SDV3DTA4M" target="_blank" class="cert-btn">
+        View Certificate
+      </a>
+    </div>
+
+    <!-- IBM – Foundation Models & Platforms -->
+    <div class="cert-card">
+      <h3>Generative AI: Foundation Models and Platforms – IBM</h3>
+      <p>Understanding foundation models and AI deployment platforms.</p>
+      <a href="https://www.coursera.org/account/accomplishments/verify/DX4SDV3DTA4M" target="_blank" class="cert-btn">
+        View Certificate
+      </a>
+    </div>
+
+    <!-- IBM – Impact & Ethics -->
+    <div class="cert-card">
+      <h3>Generative AI: Impact, Considerations & Ethical Issues – IBM</h3>
+      <p>Exploring responsible AI usage and ethical implications.</p>
+      <a href="https://coursera.org/verify/LPM1VS3J11W8" target="_blank" class="cert-btn">
+        View Certificate
+      </a>
+    </div>
+
+    <!-- UIUC – Sustainability -->
+    <div class="cert-card">
+      <h3>Introduction to Sustainability – University of Illinois</h3>
+      <p>Sustainability principles and global environmental frameworks.</p>
+      <a href="https://www.coursera.org/account/accomplishments/verify/DZDGUTDTPUZ4" target="_blank" class="cert-btn">
+        View Certificate
+      </a>
+    </div>
+
+    <!-- UC Davis – Big Data & AI Ethics -->
+    <div class="cert-card">
+      <h3>Big Data, Artificial Intelligence & Ethics – UC Davis</h3>
+      <p>Ethical considerations in AI and big data technologies.</p>
+      <a href="https://www.coursera.org/account/accomplishments/verify/Y37X7587GDL2" target="_blank" class="cert-btn">
+        View Certificate
+      </a>
+    </div>
+
+    <!-- IBM – Introduction to AI -->
+    <div class="cert-card">
+      <h3>Introduction to Artificial Intelligence – IBM</h3>
+      <p>Core AI concepts including machine learning and neural networks.</p>
+      <a href="https://www.coursera.org/account/accomplishments/verify/DXNV59LKWW8C" target="_blank" class="cert-btn">
+        View Certificate
+      </a>
+    </div>
+
+    <!-- IBM – Generative AI Prompt Engineering Basics -->
+    <div class="cert-card">
+      <h3>Generative AI: Prompt Engineering Basics – IBM</h3>
+      <p>Fundamentals of prompt design, optimization, and effective interaction with generative AI models.</p>
+      <a href="https://www.coursera.org/account/accomplishments/verify/OUOI4YI6BXND" 
+     target="_blank" 
+     class="cert-btn">
+    View Certificate
+     </a>
+    </div>
+
+  </div>
+</section>
+<!-- ================= EXPERIENCE ================= -->
+<section id="experience" class="experience-section">
+  <h2 class="section-title">Experience</h2>
+
+  <div class="experience-container">
+
+    <!-- Google -->
+    <div class="experience-card">
+      <div class="role-badge">AI / ML Internship</div>
+      <h3>Google (via Eduskills Virtual Internship Program)</h3>
+
+      <div class="experience-tags">
+        <span>Supervised Learning</span>
+        <span>Model Evaluation</span>
+        <span>Scikit-Learn</span>
+        <span>Computer Vision</span>
+        <span>Image Classification</span>
+        <span>Ethical AI</span>
+      </div>
+
+      <p>
+        Completed structured AI/ML modules and implemented supervised models using
+        Python and Scikit-learn. Explored Computer Vision concepts and industry-aligned
+        ethical AI applications.
+      </p>
+    </div>
+
+
+    <!-- SCM Garments -->
+    <div class="experience-card">
+      <div class="role-badge">IT Internship</div>
+      <h3>SCM Garments Pvt Ltd | May 2025 – June 2025 | Tiruppur</h3>
+
+      <div class="experience-tags">
+        <span>Time Series Forecasting</span>
+        <span>Inventory Analytics</span>
+        <span>Production Tracking</span>
+        <span>Material Planning</span>
+        <span>Supply Chain Data</span>
+      </div>
+
+      <p>
+         Gained hands-on exposure to enterprise IT systems supporting inventory,
+         produ ction, and operational workflows. Collaborated with cross-functional
+         teams to understand how real-time data supports material planning,
+         costing, and supply chain decision-making in large-scale manufacturing.
+      </p>
+    </div>
+
+
+    <!-- Forge Innovation -->
+    <div class="experience-card">
+      <div class="role-badge">Innovation Trainee</div>
+      <h3>Forge Innovation & Ventures</h3>
+
+      <div class="experience-tags">
+        <span>Innovation Strategy</span>
+        <span>Venture Development</span>
+        <span>Business Analytics</span>
+        <span>AI Implementation</span>
+      </div>
+
+      <p>
+         Currently working as a Graduate Innovation Trainee contributing to
+         innovation-led initiatives and venture incubation projects. 
+         Leveraging data science methodologies and AI-driven approaches to
+         analyze business problems, identify scalable solutions, and support
+         technology-focused strategic development.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= LEADERSHIP & ACTIVITIES ================= -->
+<section id="leadership" class="leadership-section">
+  <h2 class="section-title">Leadership & Activities</h2>
+
+  <div class="leadership-container">
+
+    <div class="lead-card">
+      <h3>Animal Welfare Club</h3>
+      <span class="lead-role">Volunteer</span>
+      <p>
+        Contributed to animal care initiatives and awareness programs.
+        Actively participated in organizing welfare activities and
+        supporting community engagement efforts.
+      </p>
+    </div>
+
+    <div class="lead-card">
+      <h3>Academic Innovation Vertical</h3>
+      <span class="lead-role">Documentation & Media Lead – 2024</span>
+      <p>
+        Led documentation strategy and managed media communications
+        for innovation-driven academic initiatives. Coordinated event
+        coverage and structured internal knowledge resources.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= SOFT SKILLS & LANGUAGES ================= -->
+<section id="skills-extra" class="skills-extra-section">
+  <h2 class="section-title">Core Strengths</h2>
+
+  <div class="skills-wrapper">
+
+    <!-- Soft Skills -->
+    <div class="skills-column">
+      <h3>Soft Skills</h3>
+
+      <div class="skills-grid">
+        <div class="skill-box">Analytical Thinking</div>
+        <div class="skill-box">Problem Solving</div>
+        <div class="skill-box">Effective Communication</div>
+        <div class="skill-box">Active Listening</div>
+        <div class="skill-box">Time Management</div>
+        <div class="skill-box">Adaptability</div>
+        <div class="skill-box">Ownership</div>
+        <div class="skill-box">Collaborative Mindset</div>
+      </div>
+    </div>
+
+    <!-- Languages -->
+    <div class="skills-column">
+      <h3>Languages</h3>
+
+      <div class="skills-grid">
+        <div class="skill-box lang">
+          English <span>Professional</span>
+        </div>
+
+        <div class="skill-box lang">
+          Hindi <span>Fluent</span>
+        </div>
+
+        <div class="skill-box lang">
+          Tamil <span>Native</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="contact-section">
+
+  <div class="contact-wrapper">
+
+    <h2 class="contact-title">
+      Let's Connect✨
+    </h2>
+
+    <p class="contact-subtitle">
+      Interested in collaborating, discussing AI projects,
+      internships, or innovative ideas?  
+      Let’s create something impactful together.
+    </p>
+
+    <div class="contact-cards">
+
+      <!-- Email -->
+      <div class="contact-card">
+        <div class="icon">📧</div>
+        <h3>Email Me</h3>
+        <p>maghei0706@gmail.com</p>
+        <a href="mailto:maghei0706@gmail.com" class="contact-btn">
+          Send Email
+        </a>
+      </div>
+
+      <!-- LinkedIn -->
+      <div class="contact-card">
+        <div class="icon">💼</div>
+        <h3>Connect on LinkedIn</h3>
+        <p>Professional Networking</p>
+        <a href="https://www.linkedin.com/in/magheilashaa-s-74b53a274/" 
+           target="_blank" 
+           class="contact-btn">
+          View Profile
+        </a>
+      </div>
+
+      <!-- GitHub -->
+      <div class="contact-card">
+        <div class="icon">💻</div>
+        <h3>Explore My Work</h3>
+        <p>GitHub Portfolio</p>
+        <a href="https://github.com/lashaa06" 
+           target="_blank" 
+           class="contact-btn">
+          Visit GitHub
+        </a>
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="contact-glow"></div>
+
+</section>
+
+</script>
+
+</body>
+</html>
